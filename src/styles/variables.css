@@ -1,0 +1,12 @@
+:root {
+	--ink: #17221d;
+	--muted: #68736d;
+	--paper: #f4f1ea;
+	--surface: #fffdf8;
+	--line: #d8d8cd;
+	--accent: #e16d3d;
+	--accent-dark: #b64d28;
+	--sage: #dce7dd;
+	--serif: Georgia, 'Times New Roman', serif;
+	--sans: 'Trebuchet MS', Verdana, sans-serif;
+}
